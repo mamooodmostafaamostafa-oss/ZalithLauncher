@@ -13,7 +13,7 @@ class PlatformUtils {
     companion object {
         fun createCurseForgeApi() = ApiHandler(
             "https://api.curseforge.com/v1",
-            InfoDistributor.CURSEFORGE_API_KEY
+            """$2a$10$r2yHWQC2lFMlRoDKeBXS4elpmmdbKdZz4y0wkUX1sD944.benrXrG"""
         )
 
         /**
