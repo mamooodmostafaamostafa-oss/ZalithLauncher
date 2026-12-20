@@ -11,8 +11,9 @@
     <color name="background_menu_element">#111D35</color>
     <color name="background_ripple_effect">#4000B4FF</color>
 
-    <color name="button_background">#132240</color>
-    <color name="button_background_selected">#00A8FF</color>
+        <color name="button_background">#AA0055FF</color>
+    <color name="button_background_selected">#FF00A8FF</color>
+    
     <color name="dialog_background">#0E182D</color>
 
     <color name="menu_bar">#0A1120</color>
@@ -20,8 +21,9 @@
     <color name="menu_overlay">#E60A1120</color>
     <color name="menu_progress">#00C8FF</color>
 
-    <color name="background_item">#101C33</color>
-    <color name="background_item_selected">#1B3664</color>
+        <color name="background_item">#660044CC</color>
+    <color name="background_item_selected">#CC0088FF</color>
+    
     <color name="background_item_disabled">#0B1220</color>
     <color name="background_sponsor_intermediate">#1A2E52</color>
     <color name="background_sponsor_advanced">#223D6E</color>
