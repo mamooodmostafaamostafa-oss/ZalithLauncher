@@ -9,8 +9,9 @@
         <corners android:radius="12dp" />
         <gradient
             android:angle="90"
-            android:startColor="#800D1E3A"
-            android:endColor="#99142B52"
+                            android:startColor="#990055FF"
+                android:endColor="#BB0033CC"
+            
             android:type="linear" />
         <stroke
             android:width="1.2dp"
