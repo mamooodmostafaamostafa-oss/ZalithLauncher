@@ -14,6 +14,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Zalith Launcher"
+rootProject.name = "Apexepic launcher"
 include(":jre_lwjgl3glfw")
-include(":ZalithLauncher")
+include(": Apexepiclauncher")
