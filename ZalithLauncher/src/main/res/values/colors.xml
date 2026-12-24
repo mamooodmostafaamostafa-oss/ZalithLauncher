@@ -1,44 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black_or_white">#FFFFFF</color>
-
-    <color name="background_app">#070B14</color>
+    <color name="background_app">#050914</color>
     <color name="background_app_error">#2A0A12</color>
-    <color name="background_overlay">#CC0B1324</color>
-    <color name="background_status_bar">#050810</color>
-    <color name="background_menu_top">#0D1629</color>
+    <color name="background_overlay">#B3091226</color>
+    <color name="background_status_bar">#040710</color>
+    <color name="background_menu_top">#CC0A1328</color>
     <color name="background_menu_top_error">#9C2D2D</color>
-    <color name="background_menu_element">#111D35</color>
-    <color name="background_ripple_effect">#4000B4FF</color>
+    <color name="background_menu_element">#99111E3D</color>
+    <color name="background_ripple_effect">#4D38BDF8</color>
 
-        <color name="button_background">#AA0055FF</color>
-    <color name="button_background_selected">#FF00A8FF</color>
-    
-    <color name="dialog_background">#0E182D</color>
+    <color name="button_background">#800EA5E9</color>
+    <color name="button_background_selected">#CC38BDF8</color>
 
-    <color name="menu_bar">#0A1120</color>
-    <color name="menu_bar_text">#FFFFFF</color>
-    <color name="menu_overlay">#E60A1120</color>
-    <color name="menu_progress">#00C8FF</color>
+    <color name="dialog_background">#D90B142B</color>
 
-        <color name="background_item">#660044CC</color>
-    <color name="background_item_selected">#CC0088FF</color>
-    
-    <color name="background_item_disabled">#0B1220</color>
-    <color name="background_sponsor_intermediate">#1A2E52</color>
-    <color name="background_sponsor_advanced">#223D6E</color>
+    <color name="menu_bar">#CC081021</color>
+    <color name="menu_bar_text">#F0F9FF</color>
+    <color name="menu_overlay">#D9081021</color>
+    <color name="menu_progress">#00D2FF</color>
 
-    <color name="edit_box_fill">#0E182D</color>
-    <color name="edit_box_fill_selected">#152747</color>
+    <color name="background_item">#800E1B38</color>
+    <color name="background_item_selected">#B30284C7</color>
 
-    <color name="mod_category_fill">#12203B</color>
-    <color name="text_background_fill">#12203B</color>
+    <color name="background_item_disabled">#66081021</color>
+    <color name="background_sponsor_intermediate">#9916284F</color>
+    <color name="background_sponsor_advanced">#B31E3A6E</color>
+
+    <color name="edit_box_fill">#990B152C</color>
+    <color name="edit_box_fill_selected">#CC132652</color>
+
+    <color name="mod_category_fill">#99102042</color>
+    <color name="text_background_fill">#99102042</color>
 
     <color name="settings_category">#38BDF8</color>
 
-    <color name="favorite_color">#00D4FF</color>
+    <color name="favorite_color">#00E5FF</color>
 
-    <color name="icon_color">#E2F1FF</color>
+    <color name="icon_color">#E0F2FE</color>
 
-    <color name="primary_text">#FFFFFF</color>
+    <color name="primary_text">#F8FAFC</color>
 </resources>
